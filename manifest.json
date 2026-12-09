@@ -1,6 +1,6 @@
 {
-    "name": "handy_customer",
-    "short_name": "handy_customer",
+    "name": "handy_site",
+    "short_name": "handy_site",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
